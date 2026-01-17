@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:clipToPadding="false"
+    android:elevation="4dp">
+
+    <!-- Top row: location name + delete button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvLocationName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="City, Country"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#880E4F"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="X"
+            android:textColor="@android:color/holo_red_dark"
+            android:background="@android:color/transparent"
+            android:padding="0dp"/>
+    </LinearLayout>
+
+    <!-- Temperature & wind -->
+    <TextView
+        android:id="@+id/tvTemperature"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Temperature: 0°C, Wind: 0 km/h"
+        android:textSize="14sp"
+        android:textColor="#AD1457"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

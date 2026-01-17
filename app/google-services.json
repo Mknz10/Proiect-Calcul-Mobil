@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "36346558089",
+    "project_id": "proiect-calcul-mobil-km",
+    "storage_bucket": "proiect-calcul-mobil-km.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36346558089:android:b53bf2a614189938a33858",
+        "android_client_info": {
+          "package_name": "com.example.proiectcalculmobil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrOAOPIKABs1odT0CYOBffC6SHWUgXfys"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
